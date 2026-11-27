@@ -2,6 +2,7 @@
 name: Sadia Mubashshira
 image: images/team/sadia.jpeg
 role: phd
+description: "PhD Student · Neural rendering of people"
 group: current
 about: |
   I am a Ph.D. student in the Department of Computer Science at the University of Texas at San Antonio (UTSA), with research interests in Machine Learning, Artificial Intelligence, and Data Science. My overarching goal is to develop robust computational methods for analyzing real-world systems through formal verification, program analysis, software testing, and learning-based approaches.

@@ -2,6 +2,7 @@
 name: Faisal Ahmed
 image: images/team/faisal.jpg
 role: phd
+description: "PhD Student · 3D scenes and spatial reasoning"
 group: current
 about: |
   I am a Ph.D. student in Computer Science at the University of Texas at San Antonio (UTSA), advised by Dr. John Quarles and Dr. Kevin Desai. Previously, I worked as an A&S Engineer at Huawei in Dhaka, Bangladesh.

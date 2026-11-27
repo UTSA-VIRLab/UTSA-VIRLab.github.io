@@ -2,6 +2,7 @@
 name: OFM Riaz Rahman Aranya
 image: images/team/riaz.jpeg
 role: phd
+description: "PhD Student · Medical vision AI"
 group: current
 about: |
   I’m currently a doctoral student in Computer Science at the University of Texas at San Antonio (UTSA). Before starting my Ph.D., I worked as a software engineer at several software companies based in Dhaka, Bangladesh, where I gained hands-on experience in full-stack development and real-world software engineering.

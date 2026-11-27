@@ -2,6 +2,7 @@
 name: Md Mushfiqur Azam
 image: images/team/mushfiq.jpeg
 role: phd
+description: "PhD Student · Egocentric 3D pose"
 group: current
 about: |
   I am a Ph.D student in Computer Science at the University of Texas at San Antonio (UTSA), with research interests in Computer Vision, Machine Learning and XR-Technologies. My research goal is to develop robust and interpretable models for egocentric 3D human pose estimation by leveraging spatial-temporal context and body-environment interactions from first-person visual data.

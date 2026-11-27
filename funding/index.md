@@ -1,17 +1,35 @@
 ---
-title: Projects
+title: Funding
 nav:
-  order: 1
-  tooltip: Projects and funding
+  order: 3
+  tooltip: Grants, sponsors and partners
+redirect_from:
+  - /projects/
+  - /sponsors/
 ---
 
-<h2>Current Projects</h2>
+<h2>Our sponsors</h2>
+
+<p>We gratefully acknowledge the organizations whose support makes our research possible.</p>
+
+<div class="sponsors-grid">
+  {% for sponsor in site.data.sponsors %}
+  <a class="sponsor-card" href="{{ sponsor.url }}" target="_blank" rel="noopener">
+    <img src="{{ sponsor.image | relative_url }}" alt="{{ sponsor.name }}" class="sponsor-logo" />
+    <span class="sponsor-name">{{ sponsor.name }}</span>
+  </a>
+  {% endfor %}
+</div>
+
+{% include section.html %}
+
+<h2>Current Grants</h2>
 
 <div id="current-projects"></div>
 
 {% include section.html %}
 
-<h2>Past Projects</h2>
+<h2>Past Grants</h2>
 
 <div id="past-projects"></div>
 
@@ -54,7 +72,7 @@ nav:
         function createCard(project) {
             let titleHtml;
             if (project.id) {
-                titleHtml = '<a href="' + base + 'projects/project.html?id=' + encodeURIComponent(project.id) + '" class="card-title">' + project.title + '</a>';
+                titleHtml = '<a href="' + base + 'funding/project.html?id=' + encodeURIComponent(project.id) + '" class="card-title">' + project.title + '</a>';
             } else if (project.link) {
                 titleHtml = '<a href="' + project.link + '" class="card-title" target="_blank" rel="noopener">' + project.title + '</a>';
             } else {

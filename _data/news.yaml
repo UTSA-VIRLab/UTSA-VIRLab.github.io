@@ -1,49 +1,84 @@
 # News & Updates
 # Each item has: date, title (supports HTML like <b>), and optionally:
-#   - link: external URL (LinkedIn post, article, etc.)
+#   - link: external URL (project page, article, LinkedIn post, etc.)
 #   - image: path to a thumbnail image
+# The homepage shows the newest 6 items (sorted by date); /news/ shows all.
+# Style: "<Name>'s paper <b>Short name</b> accepted at <b>Venue</b> in City, Country"
+
+- date: 2026-11-24
+  title: "VIRLab presents the <b>GRCD</b> and <b>AMGF3D</b> posters at <b>BMVC 2026</b> in Lancaster, UK"
+  image: images/slider/grcd-bmvc-26.jpg
 
 - date: 2026-10-14
-  title: "Faisal's paper 'EgoShift: Bounding the Action-Only Shortcut in Egocentric Spatial Updating' has been accepted at the <b>IEEE/CVF Winter Conference on Applications of Computer Vision (WACV) 2027</b> in Orlando, Florida!"
+  title: "Faisal's paper <b>EgoShift</b> accepted at <b>WACV 2027</b> in Orlando, Florida"
   link: https://utsa-virlab.github.io/EgoShift/
 
 - date: 2026-10-05
-  title: "Mushfiq's paper 'EgoBalanceFormer: Predicting Human Balance from Egocentric Pose and VR-Native Motion' has been accepted as a journal paper in <b>IEEE Transactions on Visualization and Computer Graphics (TVCG)</b> and presented at <b>IEEE ISMAR 2026</b> in Bari, Italy!"
+  title: "Mushfiq's paper <b>EgoBalanceFormer</b> accepted in <b>IEEE TVCG</b> and presented at <b>IEEE ISMAR 2026</b> in Bari, Italy"
   link: https://utsa-virlab.github.io/EgoBalanceFormer/
 
-- date: 2026-03-31
-  title: "Riaz's two research papers (SRA-Seg and TRACE) have been accepted at the <b>International Conference on Pattern Recognition (ICPR) 2026</b> in Lyon, France!"
-  link: https://www.linkedin.com/posts/riazaranya_icpr-icpr2026-icpr-share-7444883689530007552-LxVc?utm_source=share&utm_medium=member_desktop&rcm=ACoAACk48DgBOjDrvxSDi69SzFfwW9TWsO0P36A
+- date: 2026-08-26
+  title: "Faisal's paper <b>AMGF3D</b> accepted at <b>BMVC 2026</b> in Lancaster, UK"
+  link: https://utsa-virlab.github.io/AMGF3D/
+  image: images/publications/43-AMGF3D.png
 
-- date: 2024-06-20
-  title: "VIRLab at <b>CVPR 2024</b> in Seattle presenting Mushfiq's poster"
-  image: images/news/virlab-seattle.jpeg
-  link: https://www.linkedin.com/posts/kevinpdesai_utsacs-activity-7209226549567361025-2K0I?utm_source=share&utm_medium=member_desktop&rcm=ACoAACk48DgBOjDrvxSDi69SzFfwW9TWsO0P36A
-
-- date: 2026-03-21
-  title: "Riaz's paper 'To Agree or To Be Right?' accepted at the <b>Med-Reasoner Workshop, CVPR 2026</b>"
-  link: https://www.linkedin.com/posts/riazaranya_cvpr-cvpr2026-medreasoner-activity-7441515395729178625-Wg4o?utm_source=share&utm_medium=member_desktop&rcm=ACoAACk48DgBOjDrvxSDi69SzFfwW9TWsO0P36A
-
-- date: 2022-06-22
-  title: "<b>HR-STAN</b> wins <b style=\"color: red;\">Best Paper Award</b> at <b>CVPR 2022</b> Workshop"
-  image: images/slider/hrstan-paper.jpg
-
-- date: 2026-04-29
-  title: "Sadia's paper 'CLOTH-HUGS: Cloth Aware Human Gaussian Splatting' has been accepted at the <b>International Conference on Image Processing (ICIP) 2026</b> in Tampere, Finland!"
-  link: https://lnkd.in/p/gHD6Htv8
+- date: 2026-08-18
+  title: "Riaz's paper <b>GRCD</b> accepted at <b>BMVC 2026</b> in Lancaster, UK"
+  link: https://utsa-virlab.github.io/GRCD/
 
 - date: 2026-06-04
-  title: "Riaz's paper 'To Agree or To Be Right?' got the <b style=\"color: red;\">Best Paper Award</b> at the <b>Med-Reasoner Workshop, CVPR 2026</b>"
+  title: "Riaz's paper <b>To Agree or To Be Right?</b> wins the <b style=\"color: red;\">Best Paper Award</b> at the <b>CVPR 2026 Med-Reasoner Workshop</b>"
   link: https://med-reasoner.github.io/cvpr2026/
   image: images/news/riaz_best-paper-award.jpg
 
-- date: 2026-08-18
-  title: "Riaz's paper 'GRCD: Grounded Region Change Detection for Multi-Finding Chest X-Ray Pairs' has been accepted at the <b>British Machine Vision Conference (BMVC) 2026</b> in Lancaster, UK!"
-  link: https://lnkd.in/p/g3STSnec
+- date: 2026-04-29
+  title: "Sadia's paper <b>CLOTH-HUGS</b> accepted at <b>ICIP 2026</b> in Tampere, Finland"
+  link: https://utsa-virlab.github.io/CLOTH-HUGS/
 
-- date: 2026-08-26
-  title: "Faisal's paper 'AMGF3D: Adaptive Multi-scale Gated Fusion for Robust Indoor RGB-D 3D Object Detection' has been accepted at the <b>British Machine Vision Conference (BMVC) 2026</b>!"
-  link: https://utsa-virlab.github.io/AMGF3D/
-  image: images/publications/43-AMGF3D.png
-  
-  
+- date: 2026-03-31
+  title: "Riaz's papers <b>SRA-Seg</b> and <b>TRACE</b> accepted at <b>ICPR 2026</b> in Lyon, France"
+  link: https://www.linkedin.com/posts/riazaranya_icpr-icpr2026-icpr-share-7444883689530007552-LxVc
+
+- date: 2026-03-23
+  title: "Paper on <b>faithful segmentation attribution</b> (DEA) accepted at the <b>CVPR 2026 HOW Workshop</b>"
+  link: https://arxiv.org/abs/2603.22624
+
+- date: 2026-03-21
+  title: "Riaz's paper <b>To Agree or To Be Right?</b> accepted at the <b>CVPR 2026 Med-Reasoner Workshop</b>"
+  link: https://utsa-virlab.github.io/AgreeOrRight/
+
+- date: 2025-10-27
+  title: "Astrocyte segmentation benchmark published in the <b>Journal of Neuropathology & Experimental Neurology</b>"
+  link: https://academic.oup.com/jnen/advance-article-abstract/doi/10.1093/jnen/nlaf114/8304377
+
+- date: 2025-09-15
+  title: "New <b>NSF RITEL</b> award ($600K, PI) for collaborative VR STEM labs with high-fidelity avatars"
+  link: https://news.utsa.edu/2025/09/can-online-learning-ever-be-hands-on-two-ut-san-antonio-researchers-think-so/
+  image: images/news/ritel-1.jpg
+
+- date: 2025-04-10
+  title: "New <b>NSF HCC Medium</b> award ($1.2M, Co-PI) on adaptive auditory feedback for balance in VR"
+  link: https://news.utsa.edu/2025/04/utsa-research-shaping-future-of-accessible-virtual-reality/
+  image: images/news/hcc-medium-1.jpg
+
+- date: 2025-03-10
+  title: "Paper on predicting and explaining cognitive load, attention and working memory in VR published in <b>IEEE TVCG</b>"
+  link: https://ieeexplore.ieee.org/abstract/document/10919242
+
+- date: 2025-03-01
+  title: "Sadia (<b>TE-NeRF</b>) and Ayda (<b>self-injurious behavior analysis in autism</b>) present at the <b>WACV 2025 Workshops</b>"
+  link: https://utsa-virlab.github.io/TE-NeRF/
+
+- date: 2025-02-05
+  title: "Clinical study comparing in-person, telehealth and AR remote musculoskeletal exams published in <b>JMIR Serious Games</b>"
+  link: https://games.jmir.org/2025/1/e57443/
+
+- date: 2024-06-20
+  title: "VIRLab at <b>CVPR 2024</b> in Seattle, presenting Mushfiq's egocentric pose survey"
+  image: images/news/virlab-seattle.jpeg
+  link: https://www.linkedin.com/posts/kevinpdesai_utsacs-activity-7209226549567361025-2K0I
+
+- date: 2022-06-22
+  title: "Omar's paper <b>HR-STAN</b> wins the <b style=\"color: red;\">Best Paper Award</b> at the <b>CVPR 2022 Precognition Workshop</b>"
+  link: https://openaccess.thecvf.com/content/CVPR2022W/Precognition/html/Medjaouri_HR-STAN_High-Resolution_Spatio-Temporal_Attention_Network_for_3D_Human_Motion_Prediction_CVPRW_2022_paper.html
+  image: images/slider/hrstan-paper.jpg

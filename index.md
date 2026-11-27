@@ -11,24 +11,71 @@ nav:
 <div class="home-layout">
   <div class="home-description" markdown="1">
 
-The Vision and Immersive Realities Lab (VIRLab) at UTSA is an innovative research facility that explores the cutting-edge intersections of technology, human perception, and immersive experiences. VIRLab's interdisciplinary approach encompasses Computer Vision and Immersive Realities, including Virtual Reality (VR), Augmented Reality (AR), and Mixed Reality (MR). The lab leverages its discoveries to impact diverse fields, including healthcare, rehabilitation, virtual training, and serious gaming, with a core mission of enhancing human quality of life through immersive technologies.
+<p class="home-tagline">Computer vision and immersive realities for improving human quality of life.</p>
 
-At the heart of VIRLab's operations is an exceptional team of research students, spanning both graduate and undergraduate levels. Together, they collaborate to craft immersive experiences that push the boundaries of human-computer interaction. Their collective ambition is to make AR, VR, and MR more accessible, intuitive, and adaptable across diverse sectors. Within the healthcare sector, VIRLab concentrates its efforts on exploring the application of immersive technologies in therapy, diagnostics, and training. For instance, augmented reality finds application in assisting post-stroke patients in enhancing their range of motion through rehabilitation exercises integrated into serious games. In the realm of education, immersive VR STEM laboratories are designed to provide students with an interactive and collaborative learning experience.
+The Vision and Immersive Realities Lab (VIRLab), in the Department of Computer Science at UT San Antonio, builds systems that **see people, understand how they move and what they need, and help them** through AI and virtual/augmented reality. Our work spans three research thrusts:
 
-The lab is well-equipped with state-of-the-art hardware and software, including high-resolution headsets, motion tracking systems, and RGB-D cameras, empowering researchers to develop and evaluate increasingly lifelike immersive environments. Among the various research projects within VIRLab's scope are endeavors like 3D human pose estimation, multi-camera calibration, 3D reconstruction, mesh generation and simplification, and 3D serious game design.
+<div class="thrust-grid">
+  <div class="thrust-card">
+    <div class="thrust-icon">{% include icon.html icon="fa-solid fa-person-walking" %}</div>
+    <h3>Seeing people in 3D</h3>
+    <p>Egocentric and multi-camera 3D pose, neural rendering of clothed avatars, motion prediction and editing, and 3D scene understanding for safe VR.</p>
+  </div>
+  <div class="thrust-card">
+    <div class="thrust-icon">{% include icon.html icon="fa-solid fa-heart-pulse" %}</div>
+    <h3>Human performance</h3>
+    <p>Telerehabilitation, markerless biomechanics, behavior analysis in autism, balance and user-state prediction in VR, and collaborative VR STEM labs.</p>
+  </div>
+  <div class="thrust-card">
+    <div class="thrust-icon">{% include icon.html icon="fa-solid fa-x-ray" %}</div>
+    <h3>Medical vision AI</h3>
+    <p>Grounded radiology report generation, label-efficient medical image segmentation, and trustworthy vision-language models.</p>
+  </div>
+</div>
 
-Several of our ongoing research initiatives are generously funded/supported by the US National Science Foundation (NSF). A detailed list of the research projects can be found [here](https://utsa-virlab.github.io/projects/), while a detailed list of related publications can be found [here](https://utsa-virlab.github.io/research/).
+<div class="stats-strip">
+  <div class="stat"><span class="stat-value">$3.2M</span><span class="stat-label">research awards as PI / Co-PI</span></div>
+  <div class="stat"><span class="stat-value">5</span><span class="stat-label">NSF awards</span></div>
+  <div class="stat"><span class="stat-value">45+</span><span class="stat-label">publications</span></div>
+  <div class="stat"><span class="stat-value">2</span><span class="stat-label">Best Paper Awards (CVPR Workshops)</span></div>
+  <div class="stat"><span class="stat-value">29</span><span class="stat-label">GPUs, incl. 8× NVIDIA H200</span></div>
+  <div class="stat"><span class="stat-value">18</span><span class="stat-label">Vicon motion-capture cameras</span></div>
+</div>
+
+Our capture studio combines Vicon motion capture, 13 RGB-D cameras (Orbbec Femto Bolt, Azure Kinect), VR headsets (Meta Quest 3, HTC Vive Focus Vision), and balance, eye-tracking and EEG sensors. See our [funded projects]({{ '/funding/' | relative_url }}) and [publications]({{ '/research/' | relative_url }}).
 
   </div>
 
-  {% include news-section.html %}
+  {% include news-section.html limit=6 %}
 </div>
+
+{% include section.html %}
+
+## {% include icon.html icon="fa-solid fa-star" %} Featured work
+
+<div class="featured-grid">
+  {% for f in site.data.featured %}
+  <a class="featured-card" href="{{ f.link }}" target="_blank" rel="noopener">
+    <img src="{{ f.image | relative_url }}" alt="{{ f.name }}" loading="lazy">
+    <div class="featured-body">
+      <span class="featured-thrust">{{ f.thrust }}</span>
+      <span class="featured-name">{{ f.name }}</span>
+      <span class="featured-venue">{{ f.venue }}</span>
+      <p>{{ f.summary }}</p>
+    </div>
+  </a>
+  {% endfor %}
+</div>
+
+{% include section.html %}
+
+## {% include icon.html icon="fa-solid fa-camera" %} Life in the lab
 
 <div class="slideshow-container">
   {% for s in site.data.slider %}
     <div class="mySlides fade">
       <div class="numbertext">{{ forloop.index }} / {{ site.data.slider | size }}</div>
-      <img src="{{ s.image | relative_url }}" alt="{{ s.caption }}">
+      <img src="{{ s.image | relative_url }}" alt="{{ s.caption }}"{% if s.position %} style="object-position: {{ s.position }};"{% endif %}>
       <div class="text">{{ s.caption }}</div>
     </div>
   {% endfor %}
@@ -47,7 +94,19 @@ Several of our ongoing research initiatives are generously funded/supported by t
 
 {% include section.html %}
 
-# {% include icon.html icon="fa-regular fa-envelope" %} Contact
+## {% include icon.html icon="fa-solid fa-handshake" %} Supported by
+
+<div class="sponsor-strip">
+  {% for sponsor in site.data.sponsors %}
+  <a href="{{ sponsor.url }}" target="_blank" rel="noopener" data-tooltip="{{ sponsor.name }}">
+    <img src="{{ sponsor.image | relative_url }}" alt="{{ sponsor.name }}" loading="lazy">
+  </a>
+  {% endfor %}
+</div>
+
+{% include section.html %}
+
+## {% include icon.html icon="fa-regular fa-envelope" %} Contact
 
 
 <div class="contact-columns">

@@ -127,3 +127,30 @@ a.news-card:hover {
     border-radius: 0 0 var(--rounded, 5px) var(--rounded, 5px);
   }
 }
+
+/* "All news" link under the homepage sidebar */
+.news-all-link {
+  display: block;
+  text-align: right;
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-top: 0.6rem;
+}
+
+/* Full /news/ page: no sticky sidebar, wider cards */
+.news-sidebar.news-page {
+  max-width: 800px;
+  flex: none;
+  position: static;
+  max-height: none;
+  overflow: visible;
+  margin: 0 auto;
+}
+
+.news-page .news-title {
+  font-size: 0.95rem;
+}
+
+.news-page .news-thumb {
+  height: 160px;
+}

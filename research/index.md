@@ -1,14 +1,16 @@
 ---
 title: Publications
 nav:
-  order: 2
+  order: 1
   tooltip: Published works
 ---
-<!--## Highlighted
+## {% include icon.html icon="fa-solid fa-award" %} Highlighted
 
-{% include citation.html lookup="Open collaborative writing with Manubot" style="rich" %}
+{% include citation.html lookup="aranya2026agree" style="rich" %}
 
-{% include section.html %} 
+{% include citation.html lookup="medjaouri2022hr" style="rich" %}
+
+{% include section.html %}
 
 ## All publications
 

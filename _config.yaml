@@ -1,7 +1,7 @@
 # site properties and page defaults
 title: Vision and Immersive Realities Lab
 subtitle: CS@UTSA
-description: Vision and Immersive Realities Lab (VIRLab) in the Computer Science Department at the University of Texas at San Antonio
+description: Vision and Immersive Realities Lab (VIRLab), Department of Computer Science, College of AI, Cyber, and Computing, The University of Texas at San Antonio
 header: images/background.jpg
 footer: images/background.jpg
 proofer: false
@@ -12,8 +12,6 @@ links:
   orcid: 0000-0002-2964-8981
   google-scholar: ZzaTdlYAAAAJ
   github: UTSA-VIRLab
-  twitter: YourLabHandle
-  youtube: YourLabChannel
 
 ### jekyll settings
 

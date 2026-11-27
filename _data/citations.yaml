@@ -1135,3 +1135,28 @@
       doi     = {10.1109/TVCG.2026.3748830},
       note    = {Accepted for presentation at IEEE ISMAR 2026}
     }
+
+- id: 'azam2026tsrego'
+  doi: 'https://doi.org/10.48550/arXiv.2607.09169'
+  title: 'TSR-Ego: Temporally Guided Stereo Refinement Framework for Egocentric 3D Human Pose Estimation'
+  authors:
+    - Md Mushfiqur Azam
+    - John Quarles
+    - Kevin Desai
+  publisher: arXiv
+  date: '2026-07-10'
+  link: https://arxiv.org/abs/2607.09169
+  image: images/publications/no-preview.png
+  bibtex: 'Md Mushfiqur Azam, John Quarles, Kevin Desai, TSR-Ego: Temporally Guided Stereo Refinement Framework for Egocentric 3D Human Pose Estimation, arXiv preprint arXiv:2607.09169, 2026, https://arxiv.org/abs/2607.09169'
+
+- id: 'eghbalian2026pose2bio'
+  doi: 'https://doi.org/10.48550/arXiv.2607.08725'
+  title: 'Pose-to-Biomechanics: Bridging 3D Human Pose Estimation and Biomechanical Attribute Prediction'
+  authors:
+    - Ayda Eghbalian
+    - Kevin Desai
+  publisher: arXiv
+  date: '2026-07-09'
+  link: https://utsa-virlab.github.io/BioModule/
+  image: images/publications/no-preview.png
+  bibtex: 'Ayda Eghbalian, Kevin Desai, Pose-to-Biomechanics: Bridging 3D Human Pose Estimation and Biomechanical Attribute Prediction, arXiv preprint arXiv:2607.08725, 2026, https://arxiv.org/abs/2607.08725'

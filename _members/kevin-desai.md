@@ -5,14 +5,14 @@ role: pi
 group: pi
 affiliation: Assistant Professor of Computer Science
 about: |
-  I am currently an Assistant Professor of Computer Science at the University of Texas at San Antonio (UTSA) since Fall 2022. After finishing my PhD in Computer Science from the University of Texas at Dallas (UTD) in May 2019, I joined UTSA as a non-tenure track assistant professor of instruction with the CS department. 
+  I have been an Assistant Professor (tenure track) in the Department of Computer Science, College of AI, Cyber, and Computing, at The University of Texas at San Antonio (UTSA) since Fall 2022, where I direct the Vision and Immersive Realities Lab (VIRLab). After completing my PhD in Computer Science at The University of Texas at Dallas (UTD) in May 2019, I joined UTSA as an Assistant Professor of Instruction in the Department of Computer Science. 
   
-    My research interest and expertise are interdisciplinary with the main focus in the fields of Computer Vision and Immersive (Virtual / Augmented / Mixed) Realities with applications in the domains of healthcare, rehabilitation, virtual training, and serious gaming, with a focus on improving the quality of human life. My research has been supported through various grants. Specifically, I have received the prestigious CISE Research Initiation Initiative (CRII) award from the National Science Foundation (NSF). I am also part of two NSF Medium awards, one NSF Small award, and other local / internal grants.
+  My research interest and expertise are interdisciplinary with the main focus in the fields of Computer Vision and Immersive (Virtual / Augmented / Mixed) Realities with applications in the domains of healthcare, rehabilitation, virtual training, and serious gaming, with a focus on improving the quality of human life. My research has been supported through various grants. Specifically, I have received the National Science Foundation (NSF) CISE Research Initiation Initiative (CRII) award and the NSF Research on Innovative Technologies for Enhanced Learning (RITEL) award as PI. I am also part of two NSF Medium awards, one NSF Small award, and other local / internal grants.
 research:
-  - Computer Vision - 3D Human Pose and Shape Estimation, 3D Reconstruction (Depth Es-timation, Neural Rendering)
+  - Computer Vision - 3D Human Pose and Shape Estimation, 3D Reconstruction (Depth Estimation, Neural Rendering)
   - Immersive Realities (Mixed / Virtual / Augmented Reality)
   - Medical Image Analysis - Segmentation, Classification
-  - Application Domains - telehealth, tele-rehabilitation, virtual STEM education, virtual train-ing and other serious game applications
+  - Application Domains - telehealth, tele-rehabilitation, virtual STEM education, virtual training and other serious game applications
 
 experience:
   - Assistant Professor, UTSA (Aug 2022 - Present)

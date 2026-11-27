@@ -2,6 +2,7 @@
 name: Nazanin Amini
 image: images/team/nazanin.jpeg
 role: phd
+description: "PhD Student · Human motion and avatars"
 group: current
 about: |
   I’m currently a doctoral student in Computer Science at the University of Texas at San Antonio (UTSA), where I am conducting research under the supervision of Dr. Kevin Desai. My work focuses on “Conditioned Human Motion Generation,” aiming to explore advanced techniques in 3D human pose modeling and motion synthesis.

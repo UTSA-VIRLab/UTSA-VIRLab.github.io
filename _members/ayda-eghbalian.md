@@ -2,6 +2,7 @@
 name: Ayda Eghbalian
 image: images/team/ayda.jpeg
 role: phd
+description: "PhD Student · Biomechanics and autism"
 group: current
 about: |
   I’m a Ph.D. student in Computer Science at the University of Texas at San Antonio (UTSA), with a minor in Computer Vision. Prior to my doctoral studies, I gained several years of corporate experience and completed two bachelor's degrees in Iran.

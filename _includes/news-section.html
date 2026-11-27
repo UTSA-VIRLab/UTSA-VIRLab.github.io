@@ -1,8 +1,17 @@
+{%- comment -%}
+news-section.html
+  include.limit  – number of items to show (omit to show all)
+  include.layout – "sidebar" (homepage, default) or "page" (full /news/ page)
+{%- endcomment -%}
 {% assign news = site.data.news | sort: "date" | reverse %}
+{% assign total = news | size %}
+{% assign limit = include.limit | default: total %}
 
-<div class="news-sidebar">
+<div class="news-sidebar{% if include.layout == 'page' %} news-page{% endif %}">
+  {% if include.layout != "page" %}
   <h2>{% include icon.html icon="fa-solid fa-newspaper" %} News</h2>
-  {% for item in news %}
+  {% endif %}
+  {% for item in news limit: limit %}
   {% if item.link %}
   <a href="{{ item.link }}" class="news-card" target="_blank" rel="noopener">
   {% else %}
@@ -25,4 +34,7 @@
   </div>
   {% endif %}
   {% endfor %}
+  {% if include.layout != "page" and total > limit %}
+  <a class="news-all-link" href="{{ '/news/' | relative_url }}">All news &rarr;</a>
+  {% endif %}
 </div>

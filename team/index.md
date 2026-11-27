@@ -1,7 +1,7 @@
 ---
 title: People
 nav:
-  order: 3
+  order: 2
   tooltip: About our team
 ---
 
@@ -14,5 +14,5 @@ nav:
 ## Previous Graduate Students
 {% include list.html data="members" component="portrait" filter="group == 'alum'" class="people-grid"%}
 
-## Undergraduate Students
+## Undergraduate Alumni
 {% include list.html data="members" component="portrait" filter="group == 'undergrad'" class="people-grid"%}
