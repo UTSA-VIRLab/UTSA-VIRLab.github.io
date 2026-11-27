@@ -9,62 +9,33 @@ nav:
 
 
 <div class="home-layout">
-  <div class="home-description" markdown="1">
-
+<div class="home-description">
 <p class="home-tagline">Computer vision and immersive realities for improving human quality of life.</p>
-
-The Vision and Immersive Realities Lab (VIRLab), in the Department of Computer Science at UT San Antonio, builds systems that **see people, understand how they move and what they need, and help them** through AI and virtual/augmented reality. Our work spans three research thrusts:
-
-<div class="thrust-grid">
-  <div class="thrust-card">
-    <div class="thrust-icon">{% include icon.html icon="fa-solid fa-person-walking" %}</div>
-    <h3>Seeing people in 3D</h3>
-    <p>Egocentric and multi-camera 3D pose, neural rendering of clothed avatars, motion prediction and editing, and 3D scene understanding for safe VR.</p>
-  </div>
-  <div class="thrust-card">
-    <div class="thrust-icon">{% include icon.html icon="fa-solid fa-heart-pulse" %}</div>
-    <h3>Human performance</h3>
-    <p>Telerehabilitation, markerless biomechanics, behavior analysis in autism, balance and user-state prediction in VR, and collaborative VR STEM labs.</p>
-  </div>
-  <div class="thrust-card">
-    <div class="thrust-icon">{% include icon.html icon="fa-solid fa-x-ray" %}</div>
-    <h3>Medical vision AI</h3>
-    <p>Grounded radiology report generation, label-efficient medical image segmentation, and trustworthy vision-language models.</p>
-  </div>
+<p class="home-intro">VIRLab, in the Department of Computer Science at UT San Antonio, builds AI and VR/AR systems that <strong>see people, understand how they move and what they need, and help them</strong>.</p>
+<ul class="stats-line">
+<li><strong>$3.2M</strong> in research awards</li>
+<li><strong>5</strong> NSF awards</li>
+<li><strong>45+</strong> publications</li>
+<li><strong>2</strong> Best Paper Awards</li>
+</ul>
+<h2 class="thrusts-heading">Research thrusts</h2>
+{% for t in site.data.thrusts %}
+<div class="thrust-row">
+<div class="thrust-head">
+<span class="thrust-icon">{% include icon.html icon=t.icon %}</span>
+<h3>{{ t.name }}</h3>
 </div>
-
-<div class="stats-strip">
-  <div class="stat"><span class="stat-value">$3.2M</span><span class="stat-label">research awards as PI / Co-PI</span></div>
-  <div class="stat"><span class="stat-value">5</span><span class="stat-label">NSF awards</span></div>
-  <div class="stat"><span class="stat-value">45+</span><span class="stat-label">publications</span></div>
-  <div class="stat"><span class="stat-value">2</span><span class="stat-label">Best Paper Awards (CVPR Workshops)</span></div>
-  <div class="stat"><span class="stat-value">29</span><span class="stat-label">GPUs, incl. 8× NVIDIA H200</span></div>
-  <div class="stat"><span class="stat-value">18</span><span class="stat-label">Vicon motion-capture cameras</span></div>
+<p class="thrust-topics">{{ t.topics | join: " · " }}</p>
+<div class="thrust-papers">
+{% for p in t.papers %}
+<a class="paper-chip" href="{{ p.link }}" target="_blank" rel="noopener">{{ p.name }} <span>{{ p.venue }}</span></a>
+{% endfor %}
 </div>
-
-Our capture studio combines Vicon motion capture, 13 RGB-D cameras (Orbbec Femto Bolt, Azure Kinect), VR headsets (Meta Quest 3, HTC Vive Focus Vision), and balance, eye-tracking and EEG sensors. See our [funded projects]({{ '/funding/' | relative_url }}) and [publications]({{ '/research/' | relative_url }}).
-
-  </div>
-
-  {% include news-section.html limit=6 %}
 </div>
-
-{% include section.html %}
-
-## {% include icon.html icon="fa-solid fa-star" %} Featured work
-
-<div class="featured-grid">
-  {% for f in site.data.featured %}
-  <a class="featured-card" href="{{ f.link }}" target="_blank" rel="noopener">
-    <img src="{{ f.image | relative_url }}" alt="{{ f.name }}" loading="lazy">
-    <div class="featured-body">
-      <span class="featured-thrust">{{ f.thrust }}</span>
-      <span class="featured-name">{{ f.name }}</span>
-      <span class="featured-venue">{{ f.venue }}</span>
-      <p>{{ f.summary }}</p>
-    </div>
-  </a>
-  {% endfor %}
+{% endfor %}
+<p class="thrusts-more">See all <a href="{{ '/research/' | relative_url }}">publications</a> and <a href="{{ '/funding/' | relative_url }}">funded projects</a>.</p>
+</div>
+{% include news-section.html limit=6 %}
 </div>
 
 {% include section.html %}
@@ -91,18 +62,6 @@ Our capture studio combines Vicon motion capture, 13 RGB-D cameras (Orbbec Femto
 </div>
 
 <script src="{{ '/_scripts/home.js' | relative_url }}" defer></script>
-
-{% include section.html %}
-
-## {% include icon.html icon="fa-solid fa-handshake" %} Supported by
-
-<div class="sponsor-strip">
-  {% for sponsor in site.data.sponsors %}
-  <a href="{{ sponsor.url }}" target="_blank" rel="noopener" data-tooltip="{{ sponsor.name }}">
-    <img src="{{ sponsor.image | relative_url }}" alt="{{ sponsor.name }}" loading="lazy">
-  </a>
-  {% endfor %}
-</div>
 
 {% include section.html %}
 

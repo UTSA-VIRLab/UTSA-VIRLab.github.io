@@ -11,7 +11,7 @@
 .home-description {
   flex: 1 1 65%;
   min-width: 0;
-  text-align: justify;
+  text-align: left;
 }
 
 .news-sidebar {
@@ -98,7 +98,7 @@ a.news-card:hover {
   line-height: 1.35;
   color: var(--text, #333);
   flex: 1;
-  text-align: justify;
+  text-align: left;
 }
 
 /* Thumbnail below title, contained within card */
@@ -137,14 +137,26 @@ a.news-card:hover {
   margin-top: 0.6rem;
 }
 
-/* Full /news/ page: no sticky sidebar, wider cards */
+/* Full /news/ page: responsive grid of cards using the full width */
 .news-sidebar.news-page {
-  max-width: 800px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1rem;
+  align-items: start;
+  max-width: none;
   flex: none;
   position: static;
   max-height: none;
   overflow: visible;
-  margin: 0 auto;
+  border: none;
+  padding: 0;
+  background: none;
+}
+
+.news-page .news-card {
+  margin-bottom: 0;
+
+  box-sizing: border-box;
 }
 
 .news-page .news-title {
@@ -152,5 +164,5 @@ a.news-card:hover {
 }
 
 .news-page .news-thumb {
-  height: 160px;
+  height: 170px;
 }

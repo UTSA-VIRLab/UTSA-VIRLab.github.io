@@ -1151,7 +1151,7 @@
 
 - id: 'eghbalian2026pose2bio'
   doi: 'https://doi.org/10.48550/arXiv.2607.08725'
-  title: 'Pose-to-Biomechanics: Bridging 3D Human Pose Estimation and Biomechanical Attribute Prediction'
+  title: 'BioModule: Pose-to-Biomechanics: Bridging 3D Human Pose Estimation and Biomechanical Attribute Prediction'
   authors:
     - Ayda Eghbalian
     - Kevin Desai

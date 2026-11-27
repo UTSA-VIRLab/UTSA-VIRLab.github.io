@@ -1,0 +1,29 @@
+# Research thrusts on the homepage. Each paper links to its project page.
+- name: Seeing people in 3D
+  icon: fa-solid fa-person-walking
+  topics: [Egocentric 3D pose, Clothed-avatar rendering, Motion prediction & editing, 3D scene understanding]
+  papers:
+    - { name: "EgoShift", venue: "WACV '27", link: "https://utsa-virlab.github.io/EgoShift/" }
+    - { name: "AMGF3D", venue: "BMVC '26", link: "https://utsa-virlab.github.io/AMGF3D/" }
+    - { name: "CLOTH-HUGS", venue: "ICIP '26", link: "https://utsa-virlab.github.io/CLOTH-HUGS/" }
+    - { name: "AG-EgoPose", venue: "arXiv '26", link: "https://utsa-virlab.github.io/AG-EgoPose/" }
+    - { name: "MoSAIC", venue: "arXiv '26", link: "https://utsa-virlab.github.io/MoSAIC/" }
+    - { name: "TE-NeRF", venue: "WACVW '25", link: "https://utsa-virlab.github.io/TE-NeRF/" }
+
+- name: Human performance
+  icon: fa-solid fa-heart-pulse
+  topics: [Telerehabilitation, Markerless biomechanics, Balance in VR, Autism behavior analysis, VR STEM labs]
+  papers:
+    - { name: "EgoBalanceFormer", venue: "TVCG '26", link: "https://utsa-virlab.github.io/EgoBalanceFormer/" }
+    - { name: "BioModule", venue: "arXiv '26", link: "https://utsa-virlab.github.io/BioModule/" }
+    - { name: "Self-injurious behavior in ASD", venue: "WACVW '25", link: "https://openaccess.thecvf.com/content/WACV2025W/CV4Small/html/Eghbalian_Applying_Computer_Vision_to_Analyze_Self-Injurious_Behaviors_in_Children_with_WACVW_2025_paper.html" }
+    - { name: "AR remote MSK exam", venue: "JMIR SG '25", link: "https://games.jmir.org/2025/1/e57443/" }
+
+- name: Medical vision AI
+  icon: fa-solid fa-x-ray
+  topics: [Radiology report generation, Label-efficient segmentation, Trustworthy VLMs]
+  papers:
+    - { name: "To Agree or To Be Right?", venue: "CVPRW '26 · Best Paper", link: "https://utsa-virlab.github.io/AgreeOrRight/" }
+    - { name: "GRCD", venue: "BMVC '26", link: "https://utsa-virlab.github.io/GRCD/" }
+    - { name: "TRACE", venue: "ICPR '26", link: "https://utsa-virlab.github.io/TRACE/" }
+    - { name: "SRA-Seg", venue: "ICPR '26", link: "https://utsa-virlab.github.io/SRA-Seg/" }

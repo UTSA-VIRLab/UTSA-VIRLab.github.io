@@ -4,14 +4,6 @@ nav:
   order: 1
   tooltip: Published works
 ---
-## {% include icon.html icon="fa-solid fa-award" %} Highlighted
-
-{% include citation.html lookup="aranya2026agree" style="rich" %}
-
-{% include citation.html lookup="medjaouri2022hr" style="rich" %}
-
-{% include section.html %}
-
 ## All publications
 
 {% include search-box.html %}
